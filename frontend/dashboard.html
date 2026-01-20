@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart Food Dashboard</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg">
+
+<div class="dashboard-container">
+
+  <h1 class="dashboard-title">🥗 Smart Food Inventory</h1>
+  <p class="dashboard-subtitle">
+    Track • Manage • Reduce Food Waste
+  </p>
+
+  <!-- SUMMARY CARDS -->
+  <div class="summary-cards">
+    <div class="summary-card">
+      <h2 id="totalFoods">0</h2>
+      <p>Total Foods</p>
+    </div>
+
+    <div class="summary-card warning">
+      <h2 id="expiringSoon">0</h2>
+      <p>Expiring Soon</p>
+    </div>
+
+    <div class="summary-card success">
+      <h2 id="totalValue">₹0</h2>
+      <p>Total Value</p>
+    </div>
+  </div>
+
+  <!-- ADD FOOD -->
+  <div class="dashboard-card">
+    <h2 class="section-title">➕ Add / Update Food</h2>
+
+    <form id="foodForm">
+      <input type="hidden" id="foodId">
+
+      <input id="foodName" class="dashboard-input" placeholder="Food Name" required>
+      <input id="foodPrice" class="dashboard-input" type="number" placeholder="Price" required>
+      <input id="foodQty" class="dashboard-input" type="number" placeholder="Quantity" required>
+      <input id="foodExpiry" class="dashboard-input" type="date">
+
+      <button type="submit" class="auth-button">SAVE FOOD</button>
+      <button type="button" id="clearBtn" class="btn-clear">CLEAR</button>
+    </form>
+  </div>
+
+  <!-- FOOD LIST -->
+  <h2 class="section-title">🍱 Food Items</h2>
+
+  <input id="search" class="dashboard-input" placeholder="Search food...">
+
+  <div id="foodList" class="food-list"></div>
+
+  <button id="logoutBtn" class="logout-btn">LOGOUT</button>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

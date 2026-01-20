@@ -1,0 +1,280 @@
+/* FULL SCREEN COLORFUL BACKGROUND */
+.bg {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ff7a00, #ff007f, #00c6ff, #7b2ff7);
+  background-size: 400% 400%;
+  animation: bgMove 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* BACKGROUND ANIMATION */
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* CENTER CARD */
+.card {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  animation: fadeIn 1s ease;
+}
+
+.title {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+/* INPUT FIELDS */
+.input {
+  width: 100%;
+  padding: 16px;
+  margin: 12px 0;
+  font-size: 20px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.btn {
+  width: 100%;
+  padding: 18px;
+  font-size: 22px;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ffeb3b;
+  transform: translateY(-3px);
+}
+
+/* SWITCH TEXT */
+.switch {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.switch a {
+  color: #ffeb3b;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.switch a:hover {
+  text-decoration: underline;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* ==============================
+   DASHBOARD (ONLY)
+   ============================== */
+
+/* Dashboard container */
+.dashboard-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+  padding-top: 40px;
+}
+
+/* Dashboard title */
+.dashboard-title {
+  font-size: 42px;
+  font-weight: 900;
+  color: white;
+  text-shadow: 0 3px 8px rgba(0,0,0,0.4);
+  margin-bottom: 10px;
+}
+
+/* Dashboard subtitle */
+.dashboard-subtitle {
+  font-size: 20px;
+  color: #ffe9f2;
+  margin-bottom: 25px;
+}
+
+/* Dashboard card */
+.dashboard-card {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  backdrop-filter: blur(10px);
+  margin-bottom: 40px;
+}
+
+/* Dashboard inputs */
+.dashboard-input {
+  width: 100%;
+  padding: 15px;
+  font-size: 20px;
+  border-radius: 10px;
+  margin: 12px 0;
+  border: none;
+  outline: none;
+}
+
+/* Dashboard food list */
+.food-list {
+  margin-top: 25px;
+}
+
+/* Food item card */
+.food-item {
+  background: rgba(255, 255, 255, 0.18);
+  padding: 18px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+  color: white;
+}
+
+/* Food image */
+.food-picture {
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  margin-right: 15px;
+}
+
+/* Action buttons */
+.dashboard-btn {
+  padding: 10px 18px;
+  background: white;
+  color: black;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+.dashboard-btn:hover {
+  background: #ffeb3b;
+}
+
+/* Logout button */
+.logout-btn {
+  margin-top: 30px;
+  padding: 15px 25px;
+  font-size: 20px;
+  font-weight: bold;
+  background: black;
+  color: white;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #424242;
+}
+
+/* ===== SMART FOOD DASHBOARD ===== */
+
+.summary-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.summary-card {
+  width: 220px;
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(10px);
+  color: white;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+.summary-card h2 {
+  font-size: 42px;
+  margin: 0;
+}
+
+.summary-card p {
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+.summary-card.warning {
+  background: rgba(255, 87, 87, 0.35);
+}
+
+.summary-card.success {
+  background: rgba(76, 175, 80, 0.35);
+}
+
+.section-title {
+  font-size: 34px;
+  color: white;
+  margin: 30px 0 15px;
+  text-align: center;
+}
+
+/* Food list item */
+.food-item {
+  background: rgba(255,255,255,0.18);
+  padding: 18px;
+  border-radius: 18px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+}
+
+.food-item.expiring {
+  border-left: 6px solid #ff5252;
+}
+
+.food-info h3 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.food-info p {
+  margin: 5px 0 0;
+  font-size: 16px;
+}
+
